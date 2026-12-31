@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">Flick</string>
+    <string name="app_subtitle">Quick motion actions</string>
+
+    <!-- Notification -->
+    <string name="notification_channel_name">Gesture Detection Service</string>
+    <string name="notification_channel_description">Silent status notification while listening for chop and twist gestures.</string>
+    <string name="notification_title_active">Flick Gestures Active</string>
+    <string name="notification_content_listening_both">Listening for double-chop &amp; double-twist</string>
+    <string name="notification_content_listening_chop">Listening for double-chop flashlight</string>
+    <string name="notification_content_listening_twist">Listening for double-twist camera</string>
+    <string name="notification_content_idle">Service active — enable a gesture</string>
+    <string name="notification_content_torch_on">Flashlight ON • Double-chop to turn off</string>
+    <string name="notification_action_stop">Stop</string>
+
+    <!-- Master Service Card -->
+    <string name="master_service_title">Gesture Engine</string>
+    <string name="master_status_running">ACTIVE</string>
+    <string name="master_status_stopped">STANDBY</string>
+    <string name="master_desc_running">Background sensors are listening with zero network access.</string>
+    <string name="master_desc_stopped">Enable to listen for chop and twist motions even with the screen off.</string>
+    <string name="status_chip_torch_on">Torch ON</string>
+    <string name="status_chip_pocketed">Pocketed</string>
+    <string name="status_chip_sensors_ready">Sensors Ready</string>
+
+    <!-- Section Headers -->
+    <string name="section_gestures">GESTURES</string>
+    <string name="section_sensitivity">SENSITIVITY TUNING</string>
+    <string name="section_protection_boot">PROTECTION &amp; SYSTEM</string>
+    <string name="section_setup_checklist">SETUP CHECKLIST</string>
+
+    <!-- Feature Toggles -->
+    <string name="toggle_chop_title">Chop for Flashlight</string>
+    <string name="toggle_chop_desc">Double-chop along X/Y axes to toggle rear LED torch</string>
+    <string name="toggle_twist_title">Twist for Camera</string>
+    <string name="toggle_twist_desc">Double-twist wrist rapidly to open camera, even when locked</string>
+    <string name="toggle_pocket_title">Pocket Detection</string>
+    <string name="toggle_pocket_desc">Ignore chop and twist triggers while proximity sensor is covered</string>
+    <string name="toggle_boot_title">Start on Boot</string>
+    <string name="toggle_boot_desc">Automatically restart gesture detection after device reboot</string>
+    <string name="toggle_wakelock_title">Sensor Wake Lock</string>
+    <string name="toggle_wakelock_desc">Keep CPU partially awake for devices that sleep sensors aggressively</string>
+
+    <!-- Sensitivity Sliders -->
+    <string name="slider_chop_label">Chop Threshold</string>
+    <string name="slider_chop_hint">Lower is more sensitive • Ignores Z-axis screen taps</string>
+    <string name="slider_twist_label">Twist Threshold</string>
+    <string name="slider_twist_hint">Angular velocity around phone Y-axis</string>
+    <string name="unit_meters_per_sec_sq">m/s²</string>
+    <string name="unit_rad_per_sec">rad/s</string>
+    <string name="action_reset_defaults">Reset Defaults</string>
+
+    <!-- Setup Checklist -->
+    <string name="checklist_subtitle">Ensure Android keeps gesture detection running reliably.</string>
+    <string name="checklist_notifications_title">Notification Permission</string>
+    <string name="checklist_notifications_granted">Granted — silent status indicator enabled</string>
+    <string name="checklist_notifications_needed">Required on Android 13+ for foreground service status</string>
+    <string name="checklist_notifications_action">Grant</string>
+    <string name="checklist_battery_title">Unrestricted Battery</string>
+    <string name="checklist_battery_granted">Exempt from Doze &amp; background restrictions</string>
+    <string name="checklist_battery_needed">Prevents Android from terminating the gesture service</string>
+    <string name="checklist_battery_action">Allow</string>
+    <string name="checklist_done_badge">Ready</string>
+
+    <!-- Hardware Warnings / Test Triggers -->
+    <string name="sensor_warning_no_gyro">Gyroscope unavailable on this device — Twist for Camera disabled.</string>
+    <string name="sensor_warning_no_flash">Rear camera flash unavailable on this device.</string>
+    <string name="sensor_warning_no_proximity">Proximity sensor unavailable — Pocket Detection inactive.</string>
+    <string name="quick_test_torch">Test Torch</string>
+    <string name="quick_test_camera">Test Camera</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_master_toggle">Toggle Gesture Service</string>
+    <string name="cd_flashlight_icon">Flashlight gesture icon</string>
+    <string name="cd_camera_icon">Camera gesture icon</string>
+    <string name="cd_pocket_icon">Pocket detection icon</string>
+    <string name="cd_boot_icon">Start on boot icon</string>
+    <string name="cd_wakelock_icon">Wake lock icon</string>
+    <string name="cd_check_done">Completed</string>
+    <string name="cd_check_pending">Action required</string>
+    <string name="cd_reset_sensitivity">Reset sensitivity sliders to defaults</string>
+</resources>

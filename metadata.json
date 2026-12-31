@@ -1,0 +1,6 @@
+{
+  "name": "Flick",
+  "description": "Lightweight native gesture utility: double-chop for flashlight and double-twist for camera with proximity pocket detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
